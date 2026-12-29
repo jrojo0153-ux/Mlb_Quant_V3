@@ -7415,3 +7415,6 @@
 2026-12-28 16:09:54,583 [INFO] Ensamble cargado desde modelos de Kaggle.
 2026-12-28 16:09:54,584 [INFO] Iniciando inferencia sobre dataset histórico...
 2026-12-28 16:09:54,584 [ERROR] Error en ciclo: [Errno 2] No such file or directory: 'game_logs.csv'
+2026-12-29 00:49:15,431 [INFO] Ensamble cargado desde modelos de Kaggle.
+2026-12-29 00:49:15,431 [INFO] Iniciando inferencia sobre dataset histórico...
+2026-12-29 00:49:15,431 [ERROR] Error en ciclo: [Errno 2] No such file or directory: 'game_logs.csv'
